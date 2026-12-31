@@ -1,0 +1,497 @@
+# Wings Consulting: guías y artículos completos
+
+# Cómo encontrar los puntos de fuga de tu empresa en una semana
+
+https://wingsconsulting.es/blog/puntos-de-fuga-empresa/
+Por David Fernández, 31 de diciembre de 2026
+
+Apunta durante cinco días todo lo que se repite, se espera o se rehace. Ponle horas y coste, ordena por coste anual y ataca solo las tres primeras. Una tarea tonta de 20 minutos al día le cuesta a la empresa unos 1.400 € al año por persona con un sueldo bruto de 24.000 €.
+
+Casi ninguna empresa pierde dinero de golpe. Lo pierde en trozos pequeños que nadie apunta: un dato que se copia a mano, un presupuesto que espera tres días, una factura que hay que rehacer. Esta guía sirve para sacarlos a la luz en cinco días, sin parar la empresa y sin contratar a nadie.
+
+## Qué es un punto de fuga y en qué se diferencia de un cuello de botella
+
+Un **punto de fuga** es cualquier sitio por donde se te van horas o dinero sin que el cliente note nada a cambio. Un **cuello de botella** es el paso que marca el ritmo de todos los demás: por mucho que corras antes o después, el trabajo sale a la velocidad de ese paso.
+
+La diferencia importa porque se arreglan distinto. Una fuga se tapa: la tarea se elimina, se simplifica o se automatiza. Un cuello de botella se ensancha: se le da más capacidad o se le quita trabajo que podría hacer otro.
+
+## Los siete sitios donde mirar
+
+| Fuga | Cómo se nota | Qué dato la confirma |
+|---|---|---|
+| Esperas | «Estoy pendiente de que me digan algo» | Días entre que algo llega y alguien lo toca |
+| Rehacer trabajo | Correcciones, devoluciones, versiones 4 y 5 | De cada 10 entregas, cuántas vuelven |
+| Copiar datos | El mismo dato vive en dos o tres sitios | Minutos al día pasando información de un lado a otro |
+| Preguntas repetidas | Siempre se pregunta a la misma persona | Cuántas veces al día la interrumpen |
+| Decisiones atascadas | Todo pasa por ti | Cosas que hoy esperan tu respuesta |
+| Trabajo que no se cobra | Extras, favores, «esto te lo hago rápido» | Horas hechas menos horas facturadas |
+| Herramientas de más | Tres programas para lo mismo | Suscripciones que nadie ha abierto este mes |
+
+## El plan de cinco días
+
+### Lunes: sigue el dinero
+
+Coge un trabajo terminado hace poco y reconstruye su camino completo: desde que el cliente escribió hasta que pagó. Apunta cada paso, quién lo hizo y cuántos días pasaron entre uno y otro. Lo habitual es que el trabajo real sean unas horas y la espera, semanas.
+
+### Martes: siéntate al lado de quien hace el trabajo
+
+Una hora con dos o tres personas distintas, mirando cómo trabajan. No preguntes cómo se hace: pide que te lo enseñen. Lo que buscas son los atajos, la hoja de Excel que nadie te había contado y el «esto lo hago así porque si no, no sale».
+
+### Miércoles: apunta tus interrupciones
+
+Tú también. Cada vez que alguien te pregunte algo, una raya con el motivo. Al final del día agrúpalas. Las que se repiten son reglas que todavía no has escrito.
+
+### Jueves: abre el extracto del banco y la lista de programas
+
+Mira las suscripciones de los últimos tres meses y pregunta quién usa cada una. Mira también los pagos pequeños que se repiten. Es la fuga más fácil de cerrar y la que menos se revisa.
+
+### Viernes: ponle número y ordena
+
+Junta todo lo apuntado y calcula lo que cuesta al año. Para eso está la calculadora de abajo. Ordena de mayor a menor y corta la lista en la tercera línea.
+
+(Calculadora interactiva en la página)
+
+## Cuánto cuesta de verdad una hora de tu equipo
+
+El error más común es dividir el sueldo entre las horas del convenio. Falta lo que paga la empresa por encima y sobra tiempo que no se trabaja.
+
+1. **Sueldo bruto anual**, con pagas incluidas.
+2. **Seguridad Social a cargo de la empresa.** En 2026, para un contrato indefinido, son un 23,60 % por contingencias comunes, un 5,50 % por desempleo, un 0,60 % por formación, un 0,20 % de FOGASA y un 0,75 % del MEI, más la prima por accidentes, que depende de la actividad. En trabajo de oficina sale alrededor del 32 %. Los tipos los publica la [Seguridad Social](https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/CotizacionRecaudacionTrabajadores/36537) y se actualizan cada año.
+3. **Horas que se trabajan de verdad.** Quitando vacaciones, festivos y alguna baja, 1.700 al año es una cifra prudente.
+
+Con 24.000 € brutos: 24.000 × 1,32 ÷ 1.700 = **18,6 € la hora**. Esos veinte minutos diarios que nadie apunta son unas 77 horas en las 46 semanas que se trabajan al año. Unos 1.400 €. Por persona.
+
+## Qué hacer con las tres primeras
+
+Antes de pensar en herramientas, pasa cada fuga por estas cuatro preguntas, en este orden:
+
+1. **¿Se puede dejar de hacer?** Muchos informes se hacen porque alguien los pidió una vez. Deja de mandarlo dos semanas y mira si alguien pregunta.
+2. **¿Se puede hacer con menos pasos?** Quita aprobaciones, junta formularios, decide por tramos: hasta cierto importe, no hace falta tu firma.
+3. **¿Lo puede hacer otra persona?** Con el proceso escrito en una hoja: qué entra, qué se hace, qué sale.
+4. **¿Se puede automatizar?** Solo lo que ha sobrevivido a las tres anteriores. Para esta parte tienes la guía de [qué automatizar primero con IA](../que-automatizar-primero-con-ia/).
+
+> **El orden importa.** Automatizar algo que no hacía falta hacer solo consigue que lo inútil vaya más rápido.
+
+## Cómo saber si el cuello de botella eres tú
+
+Contesta sí o no:
+
+- Si te vas una semana, ¿se paran los presupuestos?
+- ¿Hay más de cinco cosas esperando hoy tu respuesta?
+- ¿Tu equipo te pregunta cosas que ya te preguntó el mes pasado?
+- ¿Eres el único que sabe hacer algo que se hace cada semana?
+- ¿Revisas trabajos que casi nunca corriges?
+
+Con dos síes ya tienes por dónde empezar, y no es una mala noticia. Es la fuga más cara de cualquier empresa pequeña y la única que puedes tapar sin pedir permiso a nadie. Suele tener menos que ver con los procesos que con lo que cuesta soltar.
+
+## Los errores que hacen perder la semana
+
+- **Preguntar en una reunión.** En grupo sale la versión oficial. Hay que mirar el trabajo mientras se hace.
+- **Buscar culpables.** Si el equipo cree que se busca a quién señalar, te esconderá las fugas.
+- **Hacer una lista de treinta cosas.** Con tres cerradas se nota. Con treinta abiertas no se termina ninguna.
+- **No apuntar el punto de partida.** Si no sabes cuánto tardabas antes, no sabrás si has mejorado.
+
+## Qué hacer el lunes siguiente
+
+Elige la primera de la lista, ponle una persona y una fecha a cuatro semanas, y apunta la cifra de hoy en un sitio visible. Dentro de un mes la miras. Si ha bajado, vas a por la segunda.
+
+---
+
+# Previsión de caja a 13 semanas: cómo hacerla con tus números
+
+https://wingsconsulting.es/blog/prevision-caja-13-semanas/
+Por David Fernández, 31 de diciembre de 2026
+
+Es una tabla con lo que tienes hoy en el banco, lo que vas a cobrar y lo que vas a pagar en cada una de las próximas 13 semanas. Sirve para ver con tres meses de margen en qué semana te quedarías sin dinero. Se monta en una hora y se actualiza en diez minutos cada lunes.
+
+Con más de 100 personas en la empresa estuvimos tres meses sin cobrar. Nos dejó casi al borde del colapso. Lo que aprendí es que vender y cobrar son dos cosas distintas, y que el banco solo te escucha si llegas con tiempo. Esta tabla es la que te da ese tiempo.
+
+## Por qué trece semanas
+
+Trece semanas son un trimestre. Es lo bastante largo para que quepan las nóminas, el alquiler y un pago de impuestos, y lo bastante corto para que los números sean de verdad y no deseos. Un presupuesto anual te dice si el negocio es rentable. La previsión a 13 semanas te dice si llegas a final de mes.
+
+## Qué necesitas antes de empezar
+
+- El saldo de hoy de todas las cuentas de la empresa.
+- Las facturas emitidas que no has cobrado, con la fecha en la que crees que pagarán.
+- Los gastos fijos: nóminas, Seguridad Social, alquiler, cuotas, préstamos.
+- Las facturas de proveedores que tienes que pagar.
+- Los impuestos que vencen en los próximos tres meses.
+
+## Cómo montarla paso a paso
+
+1. **Empieza por el saldo real de hoy.** El del banco, no el del programa de contabilidad.
+2. **Coloca los pagos en la semana en la que salen.** Los que no puedes mover van primero: nóminas, Seguridad Social e impuestos.
+3. **Coloca los cobros cuando los esperas de verdad.** Si un cliente paga siempre quince días tarde, ponlo quince días tarde.
+4. **Deja fuera lo que no está firmado.** Una venta probable no es un cobro. Puedes tenerla apuntada aparte.
+5. **Arrastra el saldo.** Saldo de la semana anterior, más cobros, menos pagos.
+6. **Busca la semana más baja.** Ese número, y no el saldo de hoy, es el dinero que tienes.
+
+(Calculadora interactiva en la página)
+
+## Qué mirar cuando la tengas
+
+**La semana mínima.** Es la que manda. Si en la semana 9 te quedas en 2.000 €, hoy no puedes gastar 10.000 € aunque estén en la cuenta.
+
+**Las semanas de colchón.** Divide lo que tienes entre lo que gastas en una semana normal. Es lo que aguantarías sin ingresar nada. Es un número para saberse de memoria.
+
+**Cuánto depende de un solo cliente.** Quita de la tabla el cobro más grande. Si todo se cae, tu problema no es de caja: es que dependes de una persona que no trabaja para ti.
+
+## Qué hacer si una semana sale en rojo
+
+Con margen hay muchas salidas. Sin margen, casi ninguna. Este es el orden que tiene sentido:
+
+1. **Adelanta cobros.** Llama a quien te debe antes de que venza, no después. Ofrece una razón para pagar antes o divide el pago en dos.
+2. **Pide una parte por adelantado** en los trabajos nuevos. Reparte el riesgo desde el primer día.
+3. **Habla con los proveedores.** Uno avisado con tres semanas casi siempre acepta otra fecha. Uno que se entera por un recibo devuelto, no.
+4. **Pide aplazamiento de impuestos antes del vencimiento** si lo ves venir. Que lo prepare tu asesor.
+5. **Ve al banco con la tabla en la mano.** Pedir una línea de crédito con ocho semanas de margen y los números claros es una conversación muy distinta a pedirla el día que no llegas.
+
+## Lo que dice la ley cuando no te pagan
+
+Entre empresas, el plazo de pago es de **30 días naturales** si no se ha pactado otro, y aunque se pacte no puede pasar de **60**. El retraso empieza a contar solo, sin que tengas que avisar, y desde ese momento puedes reclamar intereses y una cantidad fija de **40 €** por los costes de cobro. Está en los artículos 4, 5 y 8 de la [Ley 3/2004 de lucha contra la morosidad](https://www.boe.es/buscar/act.php?id=BOE-A-2004-21830).
+
+No siempre conviene usarlo con un buen cliente. Sí conviene que sepa que lo sabes.
+
+> **Las fechas que más sustos dan.** El IVA y las retenciones del trimestre se presentan hasta el 20 de abril, julio y octubre. En enero, las retenciones hasta el 20 y el IVA hasta el 30. Compruébalas cada año en el calendario de la [Agencia Tributaria](https://sede.agenciatributaria.gob.es) y ponlas en la tabla desde el primer día.
+
+## Los tres errores que la estropean
+
+- **Contar el IVA como tuyo.** De una factura de 1.210 €, 210 € están de paso. Apártalos al cobrar.
+- **Hacerla una vez.** Su valor está en compararla cada lunes con lo que pasó. A las cuatro semanas empiezas a acertar.
+- **Que la haga solo el gestor.** Tu gestor sabe lo que ha pasado. Lo que va a pasar lo sabes tú.
+
+## Diez minutos cada lunes
+
+Actualiza el saldo, borra la semana que ha pasado, añade una al final y apunta en una línea en qué te equivocaste. Nada más. Esa rutina es la que te evita enterarte un jueves de que el viernes no llegas.
+
+---
+
+# Qué automatizar primero con IA en tu empresa y qué no tocar
+
+https://wingsconsulting.es/blog/que-automatizar-primero-con-ia/
+Por David Fernández, 31 de diciembre de 2026
+
+Empieza por una tarea que se repita mucho, siga reglas claras, esté ya en digital y en la que un error se vea y se corrija fácil. Pruébala dos semanas con una persona y mide las horas antes y después. No empieces por decisiones sobre personas, dinero o clientes delicados.
+
+La pregunta que más se hace es qué herramienta de IA usar. Es la última que toca. Antes hay que elegir bien la tarea, porque una buena herramienta en la tarea equivocada solo da trabajo.
+
+## Las cuatro preguntas
+
+### ¿Se repite lo suficiente?
+
+Una tarea de diez minutos que haces una vez al mes no merece ni una reunión. La misma tarea diez veces al día son más de 350 horas al año. Primero, el volumen.
+
+### ¿Podrías explicarla con reglas?
+
+Si puedes escribir en una hoja cómo se hace, incluidos los casos raros, hay algo que automatizar. Si la respuesta es «depende» y no sabes de qué, primero hay que escribir el proceso.
+
+### ¿La información está ya en digital?
+
+La IA trabaja muy bien con correos, documentos, formularios y hojas de cálculo. Si lo importante está en la cabeza de alguien o en un papel, el primer proyecto es sacarlo de ahí.
+
+### ¿Qué pasa si se equivoca?
+
+Porque se va a equivocar. Si el error se ve y se arregla en un minuto, adelante. Si llega a un cliente, a Hacienda o a la nómina de alguien, tiene que haber una persona que revise antes.
+
+(Calculadora interactiva en la página)
+
+## Lo que suele funcionar y lo que no
+
+| Tarea | Por dónde ir | Por qué |
+|---|---|---|
+| Clasificar correos y solicitudes | Buen primer proyecto | Mucho volumen, reglas claras y errores fáciles de ver |
+| Pasar facturas o pedidos al sistema | Buen primer proyecto, con revisión | Sustituye copiar y pegar; una persona valida los importes |
+| Primeros borradores de presupuestos o respuestas | Funciona con revisión | Nadie empieza de cero, pero alguien firma |
+| Resumir reuniones y documentos largos | Funciona | Poco riesgo y se nota el primer día |
+| Buscar en la documentación interna | Funciona si está ordenada | Si hay tres versiones de todo, responderá con la vieja |
+| Contestar a clientes sin supervisión | Después, y por partes | Empieza por las cinco preguntas más repetidas |
+| Decidir a quién contratar o despedir | No | Afecta a personas y la ley lo trata aparte |
+| Fijar precios o aprobar gastos | No como primer paso | Un error pequeño, repetido, sale muy caro |
+
+## Cuándo no hace falta IA
+
+Muchas de las cosas que se piden a la IA se resuelven con algo más simple y más barato: una plantilla, una fórmula, una regla en el correo o una conexión entre dos programas que ya tienes. Si la tarea es siempre exactamente igual, no necesitas algo que interprete. Necesitas algo que obedezca. Deja la IA para cuando haya texto que entender, y prueba antes lo aburrido.
+
+## Cómo probarlo en dos semanas
+
+1. **Mide hoy.** Cuántas veces se hace, cuánto se tarda y cuántos errores salen. Tres números en un papel.
+2. **Decide antes qué sería un éxito.** Por ejemplo, tardar la mitad con los mismos errores o menos. Si lo decides después, siempre te parecerá que ha ido bien.
+3. **Una tarea y una persona.** La que más la sufre, no la que más sabe de tecnología.
+4. **Primera semana en paralelo.** La IA lo hace y la persona también. Se compara.
+5. **Segunda semana con revisión.** La IA lo hace y la persona corrige. Se apunta qué corrige.
+6. **Decide.** Si cumple lo que dijiste en el punto 2, se queda. Si no, se tira y a por la siguiente.
+
+> **Pregunta de control.** Las horas que se ahorran, ¿a qué se van a dedicar? Si nadie sabe contestar, el ahorro se evapora en dos semanas.
+
+## Los datos y la ley, en lo básico
+
+- **Datos personales.** Antes de meter datos de clientes o empleados en una herramienta, mira dónde se guardan, si se usan para entrenar modelos y si hay contrato de encargado del tratamiento. En las versiones gratuitas la respuesta suele ser mala.
+- **Avisar de que es una IA.** Desde el 2 de agosto de 2026, el [artículo 50 del Reglamento europeo de IA](https://artificialintelligenceact.eu/es/article/50/) pide que las personas sepan cuándo están hablando con un sistema de IA, salvo que sea evidente. Si pones un asistente en la web, que se presente como lo que es.
+- **Que el equipo sepa usarla.** El [artículo 4](https://artificialintelligenceact.eu/es/article/4/) habla de la formación en IA de quienes la manejan en tu nombre. El texto se retocó en 2026, así que consulta la versión vigente. Con ley o sin ella, es lo que separa una herramienta que se usa de una que se paga.
+
+Esto es orientación general. Si tratas datos sensibles o tomas decisiones sobre personas, que lo revise un profesional.
+
+## Los errores más caros
+
+- **Automatizar un proceso que nadie ha escrito.** El desorden va más rápido y ahora es más difícil de encontrar.
+- **Comprar cinco herramientas a la vez.** Empieza por la que ya usas, si lleva IA dentro.
+- **Medir la demo en lugar de las horas.** Lo que impresiona en una presentación puede no ahorrar ni un minuto un martes normal.
+- **Hacerlo a espaldas del equipo.** Quien hace el trabajo sabe dónde están los casos raros. Sin esa persona, lo que montes fallará en ellos.
+
+## Por dónde empezar mañana
+
+Escribe cinco tareas que tu equipo repite cada semana, pásalas por el test de arriba y quédate con la que más puntúe. Si no te salen cinco, empieza por la guía de [puntos de fuga](../puntos-de-fuga-empresa/).
+
+---
+
+# ¿Cómo aguanto si un cliente no me paga?
+
+https://wingsconsulting.es/blog/tres-meses-sin-cobrar/
+Por David Fernández, 31 de diciembre de 2026
+
+Calcula hoy cuántas semanas aguantas sin ingresar nada. Después ordena los pagos: nóminas, impuestos y Seguridad Social primero, y proveedores negociados después. Y llama al banco y al cliente ahora, porque el margen para negociar se acaba mucho antes que el dinero.
+
+Al principio de la empresa estuvimos casi un año trabajando sin ver un euro. Entonces no cobrar era aguantar: éramos dos y los gastos cabían en una mano. Después llegaron tres meses sin cobrar con más de 100 personas detrás. Eso es otra cosa. Nos dejó casi al borde del colapso.
+
+Lo cuento porque se habla mucho de cómo vender y muy poco de qué pasa cuando has vendido y no cobras.
+
+## Primero: cuántas semanas aguantas
+
+Coge lo que hay en la cuenta, súmale lo que seguro que va a entrar y réstale lo que seguro que va a salir. Divide el resultado entre lo que gastas en una semana normal. Eso es tu colchón.
+
+Sin ese número, cada decisión es una apuesta. Con él puedes dormir igual de mal, pero sabes qué semana se acaba el margen y cuántas tienes para actuar.
+
+**Si trabajas solo o con poca gente,** hazlo hoy en una hoja. Si te salen menos de ocho semanas, eso va antes que buscar clientes nuevos. Si quieres hacerlo bien, tienes la [previsión de caja a 13 semanas](../prevision-caja-13-semanas/) con su calculadora.
+
+## Segundo: en qué orden pagar
+
+Cuando no llega para todo hay que elegir, y es mejor elegir tú que dejar que lo haga el banco.
+
+1. **Las nóminas.** Un equipo que cobra tarde empieza a buscar trabajo, y eso cuesta más que cualquier retraso.
+2. **Los impuestos y la Seguridad Social.** Se pueden aplazar si lo pides a tiempo. Ignorarlos sale caro: los recargos son automáticos.
+3. **Los proveedores, hablando con ellos.** Avisados con tiempo casi siempre aceptan otra fecha.
+4. **Todo lo demás.** Suscripciones, herramientas y gastos que parecían fijos y no lo eran.
+
+## Tercero: hablar antes
+
+El margen de maniobra se acaba mucho antes que el dinero. Un banco al que llamas con semanas de colchón te escucha. El día que no puedes pagar te manda un formulario.
+
+Con el cliente pasa lo mismo. Llamar al tercer día de retraso, con educación y con una fecha, no es ser pesado. Un correo el día tres, una llamada el día siete y una propuesta de pago en dos partes el día quince. Y mientras no pague lo anterior, no se entrega más trabajo.
+
+## Lo que haría distinto
+
+- Cobrar una parte por adelantado en cualquier trabajo grande. Reparte el riesgo.
+- Tener el colchón calculado siempre, también cuando va bien.
+- No depender de un solo pago para cuadrar un trimestre.
+- Negociar las condiciones cuando el cliente todavía te quiere, no cuando ya te debe.
+
+## Lo que no te voy a decir
+
+Que hay una fórmula. Nosotros aguantamos, y podíamos no haber aguantado. Lo único que está en tu mano es saber cuántas semanas tienes y moverte en la primera.
+
+---
+
+# ¿Cuándo contrato a la primera persona?
+
+https://wingsconsulting.es/blog/primera-contratacion/
+Por David Fernández, 31 de diciembre de 2026
+
+Cuando llevas unos tres meses rechazando o retrasando trabajo que sí harías con alguien más, y tienes caja para pagar esa nómina al menos medio año. Antes de publicar la oferta, escribe en una hoja qué va a hacer esa persona un martes cualquiera. Si no puedes, todavía no toca.
+
+La primera persona que contratamos salió mal. Lo que mejor recuerdo es no saber por qué. Podía ser que el perfil no fuera el adecuado, que no explicáramos bien el trabajo o que esperáramos demasiado. Tuvimos que prescindir de ella. Después dimos con la persona adecuada, y con los años llegamos a ser más de 100.
+
+Con el tiempo se ve que esa duda tiene arreglo. Se llama dejarlo escrito antes.
+
+## Las dos señales de que toca
+
+**Estás diciendo que no a trabajo.** No un mes malo: tres meses seguidos rechazando o retrasando encargos que harías con otro par de manos.
+
+**La caja aguanta.** Una nómina fija con ingresos que varían es la forma más rápida de romperla. Haz la cuenta de seis meses de sueldo más Seguridad Social. Si con eso te quedas sin colchón, espera o empieza con alguien externo.
+
+Si solo tienes la primera señal, sube precios antes de contratar. Si solo tienes la segunda, no contrates para sentir que creces.
+
+## Antes de publicar la oferta, una hoja
+
+Tres partes y ninguna más:
+
+- **Qué entra.** De dónde le llega el trabajo.
+- **Qué hace con ello.** Los pasos, con lo que tiene que decidir en cada uno.
+- **Qué sale.** Cómo sabréis los dos que está hecho.
+
+Con la hoja delante, la entrevista cambia. Ya no buscas a alguien que te caiga bien. Buscas a alguien que pueda hacer eso.
+
+## En la selección, menos hablar y más hacer
+
+Una entrevista mide lo bien que alguien habla de sí mismo. Una prueba corta, con un caso parecido a los que tenéis cada semana, mide el trabajo. Si lleva más de una hora, págala. Fíjate en qué pregunta antes de empezar: dice más que el resultado.
+
+Y llama a dos personas con las que haya trabajado. No preguntes si era bueno, porque te dirán que sí. Pregunta qué necesitaba para trabajar bien.
+
+## El periodo de prueba es para probar
+
+Pon tres cosas que esa persona tiene que saber hacer sola al acabar el primer mes, y dilas el primer día. Reserva un rato cada semana para verlo. Casi todo lo que va a salir mal asoma pronto. Lo que falla es que nadie quiere ser quien lo diga.
+
+## Lo que no te voy a decir
+
+Que con esto no te equivocarás. Te vas a equivocar menos y, sobre todo, vas a saber en qué. Que un error te cueste dos meses y no dos años ya es contratar bien.
+
+---
+
+# ¿Cómo dejo de hacerlo todo yo?
+
+https://wingsconsulting.es/blog/dejar-de-hacerlo-todo/
+Por David Fernández, 31 de diciembre de 2026
+
+Escribe el proceso en una hoja antes de pasárselo a nadie: qué entra, qué se hace y qué sale. Después busca a la persona que lo haga y solo al final la herramienta que lo acelere. Si no puedes escribirlo no lo estás delegando, lo estás abandonando.
+
+Al empezar lo hacíamos todo a mano y sobre la marcha. Eso funciona mientras sois dos y todo cabe en una conversación. Deja de funcionar bastante antes de lo que uno cree.
+
+Casi todo el mundo intenta soltar trabajo en este orden: busca a una persona, le explica las cosas como puede y, meses después, compra un programa para arreglar el lío. Hay que hacerlo al revés.
+
+## Primero, el proceso en una hoja
+
+Si no puedes escribir cómo se hace algo, no lo puedes delegar. La hoja tiene tres partes:
+
+- **Qué entra.** Un correo, un pedido, una llamada.
+- **Qué se hace con ello.** Los pasos en orden, y con qué criterio se decide en cada uno.
+- **Qué sale.** Un documento enviado, un número en una tabla, una respuesta dada.
+
+Es lo que más cuesta, porque descubres cuánto hay en tu cabeza que no está en ningún otro sitio. También es lo que más vale. En una empresa grande, un proceso sin escribir es una persona a la que todos preguntan. En una pequeña, es un negocio que se para cuando te vas de vacaciones.
+
+## Después, la persona
+
+Con la hoja puedes explicar el trabajo una vez y bien. Las primeras semanas revisa todo, y no para corregir: para encontrar los fallos de la hoja. Que quien lo hace la mejore. Si a las pocas semanas ya no te pregunta, está delegado.
+
+Lo difícil no suele ser el proceso. Es aceptar que otra persona lo hará distinto y que distinto puede estar bien.
+
+## Al final, la herramienta
+
+Un programa o una IA no arreglan un proceso malo: lo hacen más rápido. Cuando ya funciona a mano sin ti, mira qué parte es siempre igual. Esa es la que se automatiza. Para elegirla tienes la guía de [qué automatizar primero](../que-automatizar-primero-con-ia/).
+
+## Cómo empezar esta semana
+
+1. Apunta durante cinco días todo lo que haces más de una vez.
+2. Elige lo que más horas te quita, no lo que más te molesta.
+3. Escríbelo en una hoja.
+4. Dáselo a alguien dos tardes. Si le sale con la hoja, suéltalo. Si no le sale, corrige la hoja.
+
+## Lo que no te voy a decir
+
+Que lo vas a soltar todo de golpe. Se suelta una cosa cada vez, y cada una cuesta más de lo que parece. Pero cada proceso escrito son horas que recuperas, y dirigir es tener horas para pensar.
+
+---
+
+# ¿La IA sirve de verdad en una empresa normal?
+
+https://wingsconsulting.es/blog/ia-en-una-empresa-de-100-personas/
+Por David Fernández, 31 de diciembre de 2026
+
+Sí, para quitar horas a lo repetitivo: borradores, resúmenes, clasificar y buscar en tus propios documentos. No para llevar la empresa sola ni para decidir sobre personas. Funciona cuando hay texto que se repite, criterios claros y alguien que revisa.
+
+Entre «la IA lo va a cambiar todo» y «eso es un juguete» hay un sitio aburrido donde ocurre lo útil. Consiste en que alguien deja de perder un rato cada día en una tarea que no le aportaba nada.
+
+En una empresa con mucha gente eso se multiplica. En un negocio de dos, son las tardes que te faltan.
+
+## Lo que funciona
+
+- **Primeros borradores.** Correos parecidos, respuestas frecuentes, documentación. Una persona revisa y envía, pero ya no empieza de cero.
+- **Resúmenes.** Reuniones, hilos larguísimos, documentos que hay que leer para decidir una cosa pequeña.
+- **Clasificar.** Solicitudes e incidencias que entran mezcladas y tienen que llegar a la persona correcta.
+- **Buscar en lo vuestro.** Preguntar a la documentación en lugar de al compañero que siempre lo sabe y que también tiene trabajo.
+
+En ninguno de los cuatro la IA decide. Prepara, ordena y acorta. Decide una persona.
+
+## Lo que es humo
+
+- **«Un agente que lleva tu empresa».** Lo que hay son sistemas que hacen muy bien una tarea estrecha y se equivocan con mucha seguridad fuera de ella.
+- **Meter IA sin tener el proceso escrito.** El desorden solo irá más rápido.
+- **Medirla en demostraciones.** La pregunta buena es cuántas horas ha dejado de hacer alguien y en qué las usa ahora.
+- **Usarla para contratar, evaluar o despedir.** No es su sitio.
+
+## Una tarea cada vez
+
+Haz una lista de tareas pesadas y ordénala por las horas que consumen. Coge la primera, pruébala dos semanas con quien la sufre y mira si ahorra tiempo sin perder calidad. Si sí, se queda. Si no, se descarta sin drama y a la siguiente.
+
+Ninguna por separado impresiona. Juntas son muchas horas pequeñas que vuelven a la gente que las perdía.
+
+## Si en tu empresa sois dos
+
+1. Empieza por el texto: correos, presupuestos, respuestas. Poco riesgo y se nota enseguida.
+2. Una herramienta, no cinco. Mira primero si la que ya usas lleva IA dentro.
+3. Revisa siempre. Te ahorra el borrador, no la responsabilidad.
+4. Cuenta las horas cada mes. Si no ahorra, fuera.
+
+## Lo que no te voy a decir
+
+Que la IA vaya a cambiar tu negocio por sí sola. Lo que lo cambia es tener los procesos claros y los números delante. La IA ayuda con eso y deja sitio para lo que solo puede hacer la gente.
+
+---
+
+# ¿Estoy regalando dinero en impuestos?
+
+https://wingsconsulting.es/blog/regalando-dinero-en-impuestos/
+Por David Fernández, 31 de diciembre de 2026
+
+Si no sabes, sin mirar, cuánto vas a pagar el próximo trimestre, seguramente estás perdiendo dinero, aunque no en el impuesto sino en decisiones tomadas creyendo que todo lo cobrado era tuyo. Aparta el IVA y un porcentaje para beneficios cada vez que cobres y habla con tu asesor en octubre.
+
+No soy asesor fiscal y esto no es asesoramiento. Es lo que le diría a un amigo con negocio. Lo que haya que firmar, lo firma tu asesor.
+
+## El problema no es pagar de más
+
+Mucha gente paga lo que toca, pero a ciegas. Llega el trimestre, el gestor manda la cifra y se paga. El dinero se ha perdido antes, en las decisiones que tomaste sin saber qué parte de cada euro era tuya.
+
+Emites una factura de 1.000 € más IVA y te entran 1.210. De esos, 210 € están de paso. Otra parte irá al IRPF o al Impuesto de Sociedades. Si en tu cabeza han entrado 1.210, vas a gastar como si los tuvieras.
+
+## Qué mirar cada trimestre
+
+- **El IVA que has cobrado menos el que has pagado.** Esa diferencia no es tuya. Cuéntala como si ya no estuviera.
+- **Lo que vas a pagar por beneficios.** Un porcentaje apartado cada mes, el que te diga tu asesor según tu caso.
+- **Qué gastos entran y cuáles no.** Para saberlo antes de gastar, no para gastar más.
+- **Las fechas, con el importe al lado.** Un recargo por olvido es el impuesto más tonto que existe.
+
+## Tres costumbres que ahorran dinero
+
+1. **Una cuenta solo para impuestos.** Cada vez que cobras, pasas el IVA y el porcentaje de beneficios. Lo que queda en la principal es lo que hay. Es aburrido y funciona.
+2. **Hablar con el asesor en octubre.** En octubre todavía se puede decidir algo del año. En enero solo queda liquidarlo.
+3. **Preguntar «por qué» una vez por trimestre.** No para discutir la cifra, para entenderla.
+
+## Si trabajas solo
+
+Una hoja con tres columnas basta: lo que cobras, el IVA que no es tuyo y lo que apartas para el IRPF. Se actualiza al emitir cada factura y son cinco minutos. Y cuando tengas algo más de lío, pásalo a una [previsión de caja a 13 semanas](../prevision-caja-13-semanas/), con los impuestos ya colocados en su fecha.
+
+## Lo que no te voy a decir
+
+Que hay un truco para pagar mucho menos. Hay cosas legales que mirar, y las tiene que mirar un profesional con tus números delante. Lo que sí está en tu mano es no gastarte lo que nunca fue tuyo.
+
+---
+
+# ¿Por qué hay días en los que no sé hacia dónde seguir?
+
+https://wingsconsulting.es/blog/dias-de-vacio/
+Por David Fernández, 31 de diciembre de 2026
+
+Porque dirigir es decidir sin toda la información, y cuando no hay una urgencia que decida por ti aparece la duda. No se arregla con motivación. Se arregla con rutina: un número que mirar cada semana, un proceso que mejorar y alguien con quien hablar.
+
+Hay días en los que abres el ordenador y no sabes qué toca. Las tareas están y el trabajo está. Lo que falta es la dirección. Me ha pasado con la empresa pequeña y con la empresa grande, y cuando creció también creció la pregunta de si estaba preparado.
+
+## Por qué pasa
+
+Dirigir es decidir con información incompleta. Cuando hay algo urgente, la urgencia decide por ti y ni te enteras. Cuando todo está tranquilo, te quedas a solas con la pregunta de fondo: hacia dónde empujo.
+
+Por eso estos días aparecen más en las épocas de calma que en las de crisis. En una crisis sabes lo que hay que hacer, que es aguantar. En calma tienes que elegir.
+
+## Lo que no funciona
+
+- **La motivación.** Un vídeo inspirador te sube media hora. Lo que te falta es información, no ánimo.
+- **Inventarte urgencias.** Ordenar carpetas, cambiar el logo, abrir otro proyecto. Es moverse para no decidir.
+- **Esperar a que se pase.** Se pasa y vuelve.
+
+## Tres anclas
+
+1. **Un número que mirar cada semana, el mismo día.** La caja, las ventas o los clientes activos. Te dice si vas bien aunque no lo sientas.
+2. **Un proceso que mejorar.** Los días sin dirección son buenos para arreglar lo que en los días de prisa solo se ejecuta. Si no sabes cuál, busca [por dónde se te van las horas](../puntos-de-fuga-empresa/).
+3. **Una conversación.** Con un cliente, con alguien del equipo o con otra persona que tenga empresa. Estos días suelen coincidir con días de no hablar con nadie.
+
+## Lo que no te voy a decir
+
+Que se cura. Forma parte de tener un negocio, con dos personas y con cien. Lo que cambia es que deja de pillarte por sorpresa. Ten las tres anclas decididas antes de que llegue el siguiente y será un día normal.
