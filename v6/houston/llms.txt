@@ -1,0 +1,96 @@
+# Wings Consulting
+
+> Consultoría de procesos e IA para pymes y empresas, desde Barcelona. Encontramos lo que frena tu negocio y lo arreglamos a medida. Empieza con 30 minutos.
+
+Wings Consulting es la marca de Wings Consulting Group, S.L., con sede en Barcelona (España). Ofrece consultoría de negocio, consultoría de procesos, consultoría de inteligencia artificial, automatización y software a medida para pymes y empresas de toda España. Su fundador y consultor es David Fernández Costa, que antes levantó con un socio una empresa que llegó a más de 100 personas.
+
+Datos para identificarla: marca Wings Consulting, razón social Wings Consulting Group, S.L., NIF B75610220, web https://wingsconsulting.es, responsable David Fernández Costa.
+
+## El método en tres fases
+
+Se llama método Houston por el centro de control del Apolo 13, que en 1970 ideó un arreglo con lo que había a bordo y acompañó a la tripulación hasta su vuelta. Es un nombre propio de Wings Consulting.
+
+1. Investigación: se entra en el negocio para encontrar puntos de fuga, cuellos de botella, procesos manuales y límites personales de quien dirige. Entrega: un mapa de la empresa con lo que la frena, ordenado por lo que cuesta.
+2. Solución a medida: se construye una solución 360 que conecta herramientas, procesos e IA en un solo sitio, hecha solo para esa empresa. Entrega: el sistema funcionando.
+3. Seguimiento: se comparan los avances con el punto de partida y se ajusta lo que no funciona. Entrega: la comparación con los datos del principio.
+
+## Autodiagnóstico
+
+- [¿Cuál es el problema de tu empresa?](https://wingsconsulting.es/autodiagnostico/): ocho situaciones para saber si lo que frena a la empresa es quien dirige, los números, los procesos o las herramientas. Sin registro.
+
+## Casos
+
+- [Cómo Flipeando cambió las hojas de cálculo por una herramienta que usa todo el equipo](https://wingsconsulting.es/casos/flipeando/). Inversión inmobiliaria · Flipeando: Los números de cada tanda de inversión vivían en hojas de cálculo. Construimos una calculadora que los deja ordenados y un asistente que responde en lenguaje normal.
+- [Cómo GoodNews reúne su departamento de marketing en un solo panel](https://wingsconsulting.es/casos/goodnews/). Marketing · GoodNews: Campañas, influencers, marcas, tiendas y prensa se llevaban en hojas de cálculo y correos. Hemos preparado un panel propio donde la IA deja el trabajo hecho y una persona lo aprueba.
+- [Cómo FactuPro consiguió que un gasto se registre con una foto por WhatsApp](https://wingsconsulting.es/casos/factupro/). Facturación · FactuPro: Había que copiar cada ticket a mano. Montamos la lectura automática: se manda la foto por WhatsApp y el gasto queda registrado con todos sus datos.
+- [Cómo una plataforma convierte cada pliego público en una oferta lista para presentar](https://wingsconsulting.es/casos/licitaciones/). Contratación pública · Licitaciones: Tocaba mirar varias webs a diario y leer pliegos de decenas de páginas. Construimos una plataforma que encuentra las que encajan, resume el pliego y lleva cada oferta.
+
+## Contacto
+
+- Primera conversación de 30 minutos: https://wingsconsulting.es/#reserva
+- Correo: admin@wingsconsulting.es
+
+## Guías
+
+- [Cómo encontrar los puntos de fuga de tu empresa en una semana](https://wingsconsulting.es/blog/puntos-de-fuga-empresa/): Un plan de cinco días para ver por dónde se van las horas y el dinero, con calculadora para ponerle precio a cada fuga.
+- [Previsión de caja a 13 semanas: cómo hacerla con tus números](https://wingsconsulting.es/blog/prevision-caja-13-semanas/): Una hora de trabajo para saber con tres meses de margen si vas a tener un problema. Con calculadora para probar qué pasa si te pagan tarde.
+- [Qué automatizar primero con IA en tu empresa y qué no tocar](https://wingsconsulting.es/blog/que-automatizar-primero-con-ia/): Cuatro preguntas y un test para elegir la primera tarea, probarla en dos semanas y saber si de verdad ahorra horas.
+- [¿Claude o ChatGPT para tu empresa? Cómo decidirlo en una semana](https://wingsconsulting.es/blog/claude-o-chatgpt-para-empresas/): Precios, privacidad y una prueba de cinco tareas tuyas para elegir sin fiarte de la opinión de nadie.
+- [Mapa de procesos de una empresa: ejemplo y cómo hacer el tuyo en una tarde](https://wingsconsulting.es/blog/mapa-de-procesos-ejemplo/): Un ejemplo completo, la ficha para describir cada proceso y los pasos para dibujar el tuyo en una tarde.
+
+## Artículos
+
+- [¿Cómo aguanto si un cliente no me paga?](https://wingsconsulting.es/blog/tres-meses-sin-cobrar/): Tres meses sin cobrar con más de 100 personas en la empresa, contados en el orden en que lo vas a necesitar.
+- [¿Cuándo contrato a la primera persona?](https://wingsconsulting.es/blog/primera-contratacion/): Mi primera contratación salió mal y no sabía por qué. Cuándo tiene sentido dar el paso y qué dejar escrito antes.
+- [¿Cómo dejo de hacerlo todo yo?](https://wingsconsulting.es/blog/dejar-de-hacerlo-todo/): Primero el proceso, después la persona y al final la herramienta. Al revés es como se acaba apagando fuegos.
+- [¿La IA sirve de verdad en una empresa normal?](https://wingsconsulting.es/blog/ia-en-una-empresa-de-100-personas/): Qué funciona, qué es humo y cómo se baja lo mismo a un negocio de dos personas.
+- [¿Estoy regalando dinero en impuestos?](https://wingsconsulting.es/blog/regalando-dinero-en-impuestos/): El problema no suele ser pagar de más. Es pagar a ciegas y gastar un dinero que nunca fue tuyo.
+- [¿Por qué hay días en los que no sé hacia dónde seguir?](https://wingsconsulting.es/blog/dias-de-vacio/): No es pereza ni falta de ganas. Por qué pasa y tres anclas para que un día perdido no se convierta en una semana.
+
+## Preguntas frecuentes
+
+### ¿Qué es Wings Consulting?
+Wings Consulting es una consultoría de negocio, procesos e inteligencia artificial con sede en Barcelona, dirigida por David Fernández. Ayuda a pymes y empresas de toda España a encontrar lo que las frena y a corregirlo con una solución hecha a medida. Trabaja siempre en tres fases: investigación, solución y seguimiento. La empresa detrás de la marca es Wings Consulting Group, S.L.
+
+
+### ¿Qué es el método Houston?
+Es la forma de trabajar de Wings Consulting, en tres fases: dar con el problema de fondo, montar una solución a medida empezando por lo que la empresa ya tiene y seguir hasta comprobar que funciona. El nombre viene del Apolo 13: en 1970, el centro de control de Houston ideó un arreglo con lo que había a bordo y acompañó a la tripulación hasta que volvió a casa. El nombre es nuestro: la NASA no tiene relación con Wings.
+
+### ¿Qué hace un consultor de inteligencia artificial en una pyme?
+Busca qué tareas se repiten, cuáles se pueden automatizar sin riesgo y cuáles es mejor no tocar. Después monta la solución, la conecta con las herramientas que ya se usan y enseña al equipo a manejarla. En Wings empezamos por el negocio, no por la IA: si un proceso está mal hecho, automatizarlo solo hace que falle más rápido.
+
+### ¿Qué es una consultoría de procesos?
+Es revisar cómo se hace el trabajo de principio a fin para quitar pasos que sobran, tareas que se repiten y esperas. El resultado son procesos escritos, con un responsable, que funcionan aunque falte alguien. Puedes empezar por tu cuenta con la [guía para encontrar los puntos de fuga](https://wingsconsulting.es/blog/puntos-de-fuga-empresa/).
+
+### ¿Por dónde empieza una empresa que quiere usar IA?
+Por una tarea que se repita mucho, que se pueda explicar con reglas y en la que un error se vea a tiempo. Se prueba dos semanas en paralelo y se mide. En la guía [qué automatizar primero con IA](https://wingsconsulting.es/blog/que-automatizar-primero-con-ia/) hay un test para elegirla.
+
+### ¿En qué se diferencia de una consultoría tradicional?
+En que el diagnóstico no es el final. Una consultoría clásica suele entregar un informe con recomendaciones y la ejecución queda en tus manos. Aquí se construye la solución y después se comprueba, con datos del punto de partida, si aquello que te frenaba se ha corregido.
+
+### ¿Qué recibo al terminar cada fase?
+Al acabar la investigación, un mapa de tu empresa con todo lo que la frena, ordenado por lo que te está costando. Al acabar la solución, el sistema funcionando y tu equipo usándolo. En el seguimiento, la comparación entre los datos del principio y los de ahora, para saber si ha servido.
+
+### ¿Cómo hago que mi empresa no dependa de mí?
+Escribiendo primero cómo se hace cada cosa, dándosela después a una persona y dejando la herramienta para el final. Al revés casi nunca sale. Está contado paso a paso en [cómo dejar de hacerlo todo tú](https://wingsconsulting.es/blog/dejar-de-hacerlo-todo/).
+
+### ¿Cómo hago un diagnóstico de mi empresa?
+Mira cuatro cosas: qué depende solo de ti, qué números conoces sin preguntar, qué procesos están escritos y qué trabajo se hace a mano dos veces. El [autodiagnóstico](https://wingsconsulting.es/autodiagnostico/) lo resume en ocho preguntas y te dice por dónde empezar.
+
+### ¿Para qué tipo de empresa es?
+Para quien ya tiene un negocio en marcha: desde un autónomo con un equipo pequeño hasta una empresa consolidada con muchos procesos a mano. No es para quien todavía está pensando en montar algo.
+
+### ¿Cuánto cuesta una consultoría con Wings?
+Depende del tamaño de la empresa y de lo que haya que construir, así que no hay una tarifa cerrada. La primera conversación, de 30 minutos, no se cobra. Antes de empezar cualquier trabajo tienes por escrito qué se hace, en qué plazo y por cuánto.
+
+### ¿Tengo que cambiar las herramientas que uso?
+De entrada, no. Se parte de lo que ya tienes y se conecta. Si alguna herramienta es parte del problema te lo decimos y te explicamos por qué, y decides tú.
+
+### ¿Necesito saber de inteligencia artificial?
+No. La IA se usa donde ahorra horas y no hace falta que sepas cómo funciona por dentro. Lo que sí hacemos es enseñar a tu equipo a usar lo que se monta.
+
+### ¿Se puede bonificar la formación en IA para el equipo?
+La formación para empleados puede bonificarse a través de FUNDAE si la empresa tiene crédito disponible y se cumplen los requisitos. Lo miramos contigo antes de plantear nada.
+
+### ¿Trabajáis fuera de Barcelona?
+Sí, con empresas de toda España. La conversación inicial es por videollamada y, cuando la investigación lo pide, vamos a verte.
